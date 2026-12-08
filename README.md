@@ -8,6 +8,12 @@ nmtui
 ```console
 nix --extra-experimental-features "nix-command flakes" run github:reqxdev/Nix#install
 ```
+```console
+nix --extra-experimental-features "nix-command flakes" run "https://github.com/reqxdev/Nix/archive/refs/heads/master.tar.gz#install"
+```
+
+the second command is required since Nix flake's don't support SHA-256 yet.
+
 
 ## Dual booting Win 10 + Secure Boot
 One drive per OS. The installer wipes every drive it's given. Windows boots with F8
