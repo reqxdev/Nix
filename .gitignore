@@ -1,0 +1,4 @@
+/hardware-configuration.nix
+/extra-drives.nix
+/gpu.nix
+/username.nix
